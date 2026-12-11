@@ -1,0 +1,24 @@
+package com.focamacho.ringsofascension.item.rings;
+
+import com.focamacho.ringsofascension.client.GlintRenderTypes;
+import com.focamacho.ringsofascension.item.ItemRingBase;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
+
+import java.util.function.Supplier;
+
+public class ItemRingWither extends ItemRingBase {
+
+    public ItemRingWither(Properties properties, String tooltip, Supplier<Boolean> enabled, GlintRenderTypes glintType) {
+        super(properties, tooltip, enabled, glintType);
+    }
+
+    @Override
+    public void tickCurio(String identifier, int index, LivingEntity livingEntity) {
+        if (!isEnabled.get() || livingEntity.level().isClientSide()) return;
+        if (livingEntity.hasEffect(MobEffects.WITHER)) {
+            livingEntity.removeEffect(MobEffects.WITHER);
+        }
+    }
+
+}

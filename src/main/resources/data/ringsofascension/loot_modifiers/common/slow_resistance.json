@@ -1,0 +1,14 @@
+{
+  "type": "ringsofascension:rings_modifier",
+  "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.1
+  },
+  "loot_tables": [
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/shipwreck_treasure",
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_bridge"
+  ],
+  "ring": "ringsofascension:ring_slow_resistance"
+}

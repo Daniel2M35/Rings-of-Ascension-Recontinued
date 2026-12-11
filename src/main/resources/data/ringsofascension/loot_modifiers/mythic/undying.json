@@ -1,0 +1,11 @@
+{
+  "type": "ringsofascension:rings_modifier",
+  "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.01
+  },
+  "loot_tables": [
+    "minecraft:chests/woodland_mansion"
+  ],
+  "ring": "ringsofascension:ring_undying"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "ringsofascension:rings_modifier",
+  "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.03
+  },
+  "loot_tables": [
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_library"
+  ],
+  "ring": "ringsofascension:ring_regeneration"
+}
