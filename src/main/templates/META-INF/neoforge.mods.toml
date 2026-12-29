@@ -27,6 +27,6 @@ description='''Rings of Ascension is a mod that uses the Curios API to add 20+ n
 [[dependencies.${mod_id}]]
     modId="curios"
     type="required"
-    versionRange="[17.0.0,)"
+    versionRange="[18.0.0-beta.2,)"
     ordering="NONE"
     side="BOTH"
